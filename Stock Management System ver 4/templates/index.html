@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ user.username }}'s Portfolio</title></head>
+<body>
+  <h1>Welcome, {{ user.username }}</h1>
+  <a href="/logout">Logout</a>
+
+  <h2>Portfolio</h2>
+  <table border="1">
+    <tr>
+      <th>Symbol</th>
+      <th>Quantity</th>
+      <th>Purchase Price</th>
+      <th>Current Price</th>
+      <th>Value</th>
+      <th>P/L</th>
+    </tr>
+    {% for stock in user.portfolio.stocks %}
+    <tr>
+      <td>{{ stock.symbol }}</td>
+      <td>{{ stock.quantity }}</td>
+      <td>{{ '%.2f'|format(stock.price_at_purchase) }}</td>
+      <td>{{ '%.2f'|format(stock.price) }}</td>
+      <td>{{ '%.2f'|format(stock.value()) }}</td>
+      <td>{{ '%.2f'|format(stock.profit_loss()) }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+
+  <h3>Add Stock</h3>
+  <form action="/add-stock" method="post">
+    <input type="text" name="symbol" placeholder="Symbol" required>
+    <input type="number" name="quantity" placeholder="Quantity" required>
+    <button type="submit">Add</button>
+  </form>
+
+  <h2>Pinned Stocks</h2>
+<ul>
+  {% for symbol in user.Pinned_stocks.pinned %}
+    <li>
+      <strong>{{ symbol }}</strong>:
+      {% if market.get_price(symbol) %}
+        ${{ '%.2f'|format(market.get_price(symbol)) }}
+      {% else %}
+        price unavailable
+      {% endif %}
+      {% if pinned_charts[symbol] %}
+        <div>
+          <img src="{{ pinned_charts[symbol] }}" alt="Chart for {{ symbol }}" width="500">
+        </div>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
+
+  <h3>Pin Stock</h3>
+  <form action="/pin-stock" method="post">
+    <input type="text" name="symbol" placeholder="Symbol" required>
+    <button type="submit">Pin</button>
+  </form>
+</body>
+</html>

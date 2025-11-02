@@ -1,0 +1,80 @@
+{
+    "Rishabh": {
+        "username": "Rishabh",
+        "portfolio": [
+            {
+                "symbol": "AAPL",
+                "quantity": 30,
+                "price_at_purchase": 211.19
+            },
+            {
+                "symbol": "NVDA",
+                "quantity": 30,
+                "price_at_purchase": 135.32
+            }
+        ],
+        "pinned": [
+            "AAPL",
+            "NVDA"
+        ]
+    },
+    "Ahmed": {
+        "username": "Ahmed",
+        "portfolio": [
+            {
+                "symbol": "MSFT",
+                "quantity": 30,
+                "price_at_purchase": 454.26
+            },
+            {
+                "symbol": "GOOGL",
+                "quantity": 20,
+                "price_at_purchase": 166.14
+            }
+        ],
+        "pinned": [
+            "MSFT",
+            "GOOGL"
+        ]
+    },
+    "Alexandr": {
+        "username": "Alexandr",
+        "portfolio": [
+            {
+                "symbol": "CAT",
+                "quantity": 50,
+                "price_at_purchase": 353.58
+            },
+            {
+                "symbol": "META",
+                "quantity": 30,
+                "price_at_purchase": 640.25
+            }
+        ],
+        "pinned": [
+            "BMY",
+            "CSCO",
+            "NFLX"
+        ]
+    },
+    "Bob": {
+        "username": "Bob",
+        "portfolio": [
+            {
+                "symbol": "AAPL",
+                "quantity": 20,
+                "price_at_purchase": 211.19
+            },
+            {
+                "symbol": "GOOGL",
+                "quantity": 100,
+                "price_at_purchase": 165.37
+            }
+        ],
+        "pinned": [
+            "AAPL",
+            "NFLX",
+            "GOOGL"
+        ]
+    }
+}
