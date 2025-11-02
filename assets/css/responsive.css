@@ -1,0 +1,310 @@
+/* Stock Management System - Responsive Stylesheet */
+
+/* Large devices (desktops, less than 1200px) */
+@media (max-width: 1199.98px) {
+    .container {
+        max-width: 1140px;
+        padding: 0 20px;
+    }
+    
+    /* Ensure cards maintain equal height */
+    .row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    
+    .card {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .card-body {
+        flex: 1 1 auto;
+    }
+    
+    /* Fix feature cards alignment */
+    .feature-card .card-body {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+    
+    .feature-card .btn {
+        margin-top: auto;
+    }
+    
+    /* Fix pricing cards */
+    .pricing-card {
+        height: 100%;
+    }
+    
+    .pricing-features {
+        margin-bottom: 20px !important;
+    }
+}
+
+/* Medium devices (tablets, less than 992px) */
+@media (max-width: 991.98px) {
+    .container {
+        max-width: 960px;
+        padding: 0 15px;
+    }
+    
+    /* Grid system adjustments */
+    .row {
+        margin: 0 -10px;
+    }
+    
+    .col, .col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
+    .col-7, .col-8, .col-9, .col-10, .col-11, .col-12 {
+        padding: 0 10px;
+    }
+    
+    /* Two column layout for tablets */
+    .col-md-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+    
+    .col-md-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    /* Navigation adjustments */
+    .navbar-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #2c3e50;
+        flex-direction: column;
+        padding: 20px 0;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+    
+    .navbar-menu.active {
+        display: flex;
+    }
+    
+    .navbar-item {
+        margin: 10px 0;
+        text-align: center;
+    }
+    
+    .navbar-toggle {
+        display: block;
+    }
+    
+    /* Content adjustments */
+    .hero {
+        padding: 80px 0;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .section {
+        padding: 60px 0;
+    }
+    
+    /* Card adjustments */
+    .card {
+        margin-bottom: 20px;
+    }
+    
+    .card-body {
+        padding: 20px;
+    }
+    
+    /* Fix feature cards */
+    .feature-icon {
+        height: 70px;
+        width: 70px;
+    }
+    
+    /* Fix pricing cards */
+    .pricing-card {
+        margin-bottom: 30px;
+    }
+    
+    .pricing-card[style*="transform: scale(1.05)"] {
+        transform: scale(1) !important;
+        border: 2px solid #3498db;
+    }
+    
+    /* Company page specific */
+    .company-image {
+        height: 300px;
+    }
+    
+    /* Portfolio summary */
+    .portfolio-summary .col-3,
+    .portfolio-summary .col-4 {
+        flex: 0 0 50%;
+        max-width: 50%;
+        margin-bottom: 20px;
+    }
+    
+    /* Footer adjustments */
+    .footer-column {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+/* Small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) {
+    .container {
+        max-width: 720px;
+        padding: 0 15px;
+    }
+    
+    /* Typography adjustments */
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.75rem;
+    }
+    
+    h3 {
+        font-size: 1.5rem;
+    }
+    
+    /* Button adjustments */
+    .btn {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+        padding: 12px 20px;
+    }
+    
+    .btn-sm {
+        display: inline-block;
+        width: auto;
+    }
+    
+    /* Grid system adjustments */
+    .row {
+        margin: 0 -8px;
+    }
+    
+    .col, .col-1, .col-2, .col-3, .col-4, .col-5, .col-6,
+    .col-7, .col-8, .col-9, .col-10, .col-11, .col-12 {
+        padding: 0 8px;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    .col-sm-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+    
+    /* Navigation adjustments */
+    .navbar-menu {
+        position: fixed;
+        top: 60px;
+        left: -100%;
+        width: 80%;
+        height: calc(100vh - 60px);
+        background-color: #2c3e50;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        transition: left 0.3s ease;
+        z-index: 1000;
+    }
+    
+    .navbar-menu.active {
+        left: 0;
+    }
+    
+    /* Content adjustments */
+    .hero {
+        padding: 60px 0;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .section {
+        padding: 50px 0;
+    }
+    
+    .section-title {
+        margin-bottom: 2rem;
+    }
+    
+    /* Card adjustments */
+    .card {
+        margin-bottom: 20px;
+    }
+    
+    .card-body {
+        padding: 15px;
+    }
+    
+    /* Table adjustments */
+    .stock-table {
+        font-size: 0.9rem;
+    }
+    
+    .stock-table th,
+    .stock-table td {
+        padding: 10px 8px;
+    }
+    
+    /* Portfolio summary */
+    .portfolio-summary {
+        padding: 20px;
+    }
+    
+    .portfolio-summary .col-3,
+    .portfolio-summary .col-4,
+    .portfolio-summary .col-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 15px;
+    }
+    
+    .portfolio-value {
+        font-size: 1.8rem;
+    }
+    
+    /* Footer adjustments */
+    .footer {
+        padding: 50px 0 30px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+    }
+    
+    .footer-column {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    
+    .social-icons {
+        justify-content: center;
+    }
+    
+    /* Chart containers */
+    .chart-container {
+        height: 300px !important;
+    }
+}
